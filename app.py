@@ -76,4 +76,5 @@ def style_alerta(val):
     return f'background-color: {color}'
 
 st.write(f"Mostrando {len(df_res)} registros.")
+
 st.dataframe(df_res.style.applymap(style_alerta, subset=['ALERTA']), use_container_width=True)
